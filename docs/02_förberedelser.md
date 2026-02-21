@@ -16,9 +16,10 @@ Operativsystem installerades på Raspberry Pi via **Pi-Imager**
 # Anslutning via SSH
 Efter installation av OS anslöt jag till Raspberry Pi via ssh från en terminal. Där användaren är den du angav i Pi-Imager och IP adress till Pi.
 
-´´´bash 
+```bash
 ssh <användare>@<IP-adress>
-´´´
+```
+
 
 
 
