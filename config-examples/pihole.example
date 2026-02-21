@@ -1,0 +1,14 @@
+# Exempel på DNS-konfiguration använd i detta projekt.
+# Ändra upstream DNS efter eget val.
+
+# Upstream DNS
+Primary DNS:   9.9.9.9          (Quad9 - Filtrerad, DNSSEC)
+Secondary DNS: 149.112.112.112  (Quad9 - Sekundär)
+
+#Förklaring av DNS-alternativ
+#Filtrerad: Blockerar automatiskt domäner kopplade till skadlig aktivitet.
+
+#DNSSEC: DNS-svaren är kryptografiskt signerade vilket säkerställer att 	 svaren inte blir manipulerade. 
+
+# Blocklist
+https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts

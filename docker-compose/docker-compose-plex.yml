@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  plex:
+    image: linuxserver/plex
+    container_name: plex
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/Stockholm
+    volumes:
+      - /home/<username>/docker/plex:/config
+      - /home/<username>/docker/plex/transcode:/transcode
+      - /mnt/nas/media:/media
+    ports:
+      - "32400:32400"
+    restart: unless-stopped
